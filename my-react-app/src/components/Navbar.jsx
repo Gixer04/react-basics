@@ -1,11 +1,34 @@
-import { Link } from 'react-router-dom'
+import { NavLink } from 'react-router-dom'
 
 function Navbar() {
     return (
         <nav>
-            <Link to="/">Home</Link>
-            <Link to="/about">About</Link>
-            <Link to="/contact">Contact</Link>
+            <NavLink
+                to="/"
+                className={({ isActive }) =>
+                    isActive ? 'active' : ''
+                }
+            >
+                Home
+            </NavLink>
+
+            <NavLink
+                to="/about"
+                className={({ isActive }) =>
+                    isActive ? 'active' : ''
+                }
+            >
+                About
+            </NavLink>
+
+            <NavLink
+                to="/contact"
+                className={({ isActive }) =>
+                    isActive ? 'active' : ''
+                }
+            >
+                Contact
+            </NavLink>
         </nav>
     )
 }
